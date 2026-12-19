@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mahi1710-naik.github.io/sitemap.xml
